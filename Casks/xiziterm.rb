@@ -1,9 +1,9 @@
 cask "xiziterm" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.0"
-  sha256 arm:   "accfdf570239403493f761f0639560050dad7171097bc520d58ee67693f9eaf9",
-         intel: "92f257e1ed9bfeaf8a79af7ebaf9e553501a6c12d488b3175f4ce053174fec81"
+  version "0.2.1"
+  sha256 arm:   "4f386ab2b0b1980eac4d5ee89acc691c836458d04a1a7de949f3816973067c8f",
+         intel: "cea24fcb6d7b361b237cdd25827a6f042e90a860e81a841c048f06db9113798f"
 
   url "https://github.com/zcc0030/XiZiTerm/releases/download/v#{version}/XiZiTerm-#{version}-#{arch}.dmg"
   name "XiZiTerm"
